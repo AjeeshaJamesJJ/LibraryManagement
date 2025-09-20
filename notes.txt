@@ -1,0 +1,6 @@
+write datasource and jpa properties configuration in application.properties
+create a restcontroller, service, model and repo packages
+created methods for add, update, patch, read and delete books
+use custom exception handler class and global exception handler class to customize the error response accordingly
+use response entity in controller to send response so we can artificially modify status and header for the responses
+added pagination, sorting for reading data from db
